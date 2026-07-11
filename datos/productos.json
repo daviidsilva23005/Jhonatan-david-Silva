@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "titulo": "Funda Silicona iPhone 15 Pro",
+    "precio": 14500,
+    "imagen": "./assets/funda-silicona.jpg",
+    "categoria": "fundas",
+    "descripcion": "Protección premium con interior de microfibra.\nAjuste perfecto y tacto suave.",
+    "destacado": false,
+    "claseTexto": "text-light"
+  },
+  {
+    "id": 2,
+    "titulo": "Cargador Rápido 20W USB-C",
+    "precio": 22000,
+    "imagen": "./assets/cargador-20w.jpg",
+    "categoria": "cargadores",
+    "descripcion": "Carga tu dispositivo al 50% en solo 30 minutos.\nCompatibilidad universal.",
+    "destacado": true,
+    "claseTexto": "text-dark"
+  },
+  {
+    "id": 3,
+    "titulo": "Cable Lightning Reforzado 1.2m",
+    "precio": 9800,
+    "imagen": "./assets/cable-lightning.jpg",
+    "categoria": "cables",
+    "descripcion": "Diseño de nylon trenzado de alta resistencia.\nSoporta transferencia de datos.",
+    "destacado": false,
+    "claseTexto": "text-light"
+  },
+  {
+    "id": 4,
+    "titulo": "Vidrio Templado 9D Curvo",
+    "precio": 5500,
+    "imagen": "./assets/vidrio-9d.jpg",
+    "categoria": "protectores",
+    "descripcion": "Máxima resistencia contra impactos y rayones.\nNo afecta la sensibilidad táctil.",
+    "destacado": false,
+    "claseTexto": "text-light"
+  },
+  {
+    "id": 5,
+    "titulo": "Funda Spigen Armor",
+    "precio": 28000,
+    "imagen": "./assets/funda-spigen.jpg",
+    "categoria": "fundas",
+    "descripcion": "Protección de grado militar contra caídas.\nBordes elevados para la cámara.",
+    "destacado": true,
+    "claseTexto": "text-dark"
+  },
+  {
+    "id": 6,
+    "titulo": "Cargador Portátil Powerbank 10k",
+    "precio": 35000,
+    "imagen": "./assets/powerbank.jpg",
+    "categoria": "cargadores",
+    "descripcion": "Batería externa de alta capacidad.\nDos puertos de salida USB.",
+    "destacado": false,
+    "claseTexto": "text-light"
+  }
+]
